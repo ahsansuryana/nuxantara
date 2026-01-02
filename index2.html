@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nuxantara — Digital Web Solutions</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Custom Config -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#1E40AF",
+              accent: "#10B981",
+            },
+          },
+        },
+      };
+    </script>
+
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  </head>
+
+  <body class="bg-slate-50 text-slate-800 scroll-smooth">
+    <!-- NAVBAR -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur shadow-sm">
+      <div
+        class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center"
+      >
+        <h1 class="text-xl font-bold text-primary">Nuxantara</h1>
+        <ul class="hidden md:flex gap-8 font-medium">
+          <li><a href="#home" class="hover:text-accent">Home</a></li>
+          <li><a href="#services" class="hover:text-accent">Services</a></li>
+          <li><a href="#portfolio" class="hover:text-accent">Portfolio</a></li>
+          <li><a href="#contact" class="hover:text-accent">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section
+      id="home"
+      class="relative min-h-screen flex items-center justify-center"
+    >
+      <!-- Background Image -->
+      <div class="absolute inset-0">
+        <img
+          src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1920&q=80"
+          alt="Technology Background"
+          class="w-full h-full object-cover"
+        />
+        <!-- Overlay -->
+        <div
+          class="absolute inset-0 bg-gradient-to-br from-primary/90 to-accent/80"
+        ></div>
+      </div>
+
+      <!-- Content -->
+      <div class="relative z-10 text-center text-white px-6 max-w-3xl">
+        <h2
+          class="text-4xl md:text-6xl font-extrabold leading-tight mb-6"
+          data-aos="fade-up"
+        >
+          Building Modern <br />
+          Web & Digital Systems
+        </h2>
+
+        <p
+          class="text-lg md:text-xl text-white/90 mb-10"
+          data-aos="fade-up"
+          data-aos-delay="150"
+        >
+          Nuxantara crafts scalable websites and web applications with strong
+          UX, clean engineering, and modern technology.
+        </p>
+
+        <div
+          class="flex flex-col sm:flex-row gap-4 justify-center"
+          data-aos="fade-up"
+          data-aos-delay="300"
+        >
+          <a
+            href="#portfolio"
+            class="px-8 py-3 rounded-full bg-white text-primary font-semibold hover:bg-slate-100 transition"
+          >
+            View Our Work
+          </a>
+          <a
+            href="#contact"
+            class="px-8 py-3 rounded-full border border-white text-white hover:bg-white hover:text-primary transition"
+          >
+            Get in Touch
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="py-24 max-w-7xl mx-auto px-6">
+      <h3 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">
+        Our Services
+      </h3>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="p-8 bg-white rounded-xl shadow" data-aos="fade-up">
+          <h4 class="text-xl font-semibold mb-3">Website Development</h4>
+          <p>
+            Modern, fast, and responsive websites tailored to your business
+            needs.
+          </p>
+        </div>
+        <div
+          class="p-8 bg-white rounded-xl shadow"
+          data-aos="fade-up"
+          data-aos-delay="100"
+        >
+          <h4 class="text-xl font-semibold mb-3">Web Application</h4>
+          <p>
+            Scalable web apps with clean architecture and great user experience.
+          </p>
+        </div>
+        <div
+          class="p-8 bg-white rounded-xl shadow"
+          data-aos="fade-up"
+          data-aos-delay="200"
+        >
+          <h4 class="text-xl font-semibold mb-3">UI / UX Design</h4>
+          <p>
+            Design focused on usability, clarity, and modern visual language.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="py-24 bg-slate-100">
+      <div class="max-w-7xl mx-auto px-6">
+        <h3 class="text-3xl font-bold text-center mb-12" data-aos="fade-up">
+          Our Work
+        </h3>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div
+            class="h-56 bg-gradient-to-br from-primary to-accent rounded-xl"
+            data-aos="zoom-in"
+          ></div>
+          <div
+            class="h-56 bg-gradient-to-br from-primary to-accent rounded-xl"
+            data-aos="zoom-in"
+            data-aos-delay="100"
+          ></div>
+          <div
+            class="h-56 bg-gradient-to-br from-primary to-accent rounded-xl"
+            data-aos="zoom-in"
+            data-aos-delay="200"
+          ></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-24 max-w-3xl mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold mb-6" data-aos="fade-up">
+        Let’s Build Something Together
+      </h3>
+      <p class="mb-8" data-aos="fade-up" data-aos-delay="100">
+        Have a project in mind? Let’s talk.
+      </p>
+      <a
+        href="#"
+        class="px-10 py-3 rounded-full bg-primary text-white hover:bg-primary/90 transition"
+      >
+        Contact Us
+      </a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-8 text-center text-sm text-slate-500">
+      © 2026 Nuxantara. All rights reserved.
+    </footer>
+
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 800,
+        once: true,
+      });
+    </script>
+  </body>
+</html>
